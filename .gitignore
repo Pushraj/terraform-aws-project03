@@ -1,0 +1,23 @@
+# Local Terraform working directory (provider binaries/plugins)
+**/.terraform/*
+
+# Terraform state files — NEVER commit to GitHub
+*.tfstate
+*.tfstate.*
+
+# Saved execution plans & crash logs
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+
+# Local override / secret variable files
+*.tfvars.local
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Editor & OS files
+.DS_Store
+.vscode/
